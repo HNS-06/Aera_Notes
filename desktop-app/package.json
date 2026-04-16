@@ -1,0 +1,15 @@
+{
+  "name": "aeranotes",
+  "version": "1.0.0",
+  "description": "Gesture-Based Floating Memory System with Ambient Intelligence",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start-engine": "cd ../gesture-engine && py -m pip install -r requirements.txt && py gesture_engine.py",
+    "start-all": "start cmd /k \"cd ../gesture-engine && py gesture_engine.py\" && electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com;">
+  <title>AeraNotes Overlay</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div id="ws-status" class="error">
+    <div class="dot"></div>
+    <span id="ws-status-text">Connecting...</span>
+  </div>
+
+  <div id="notes-container"></div>
+  
+  <div id="gesture-cursor">
+    <div class="cursor-ring" data-gesture="NONE"></div>
+    <div class="gesture-label"></div>
+  </div>
+
+  <div id="gesture-toast"></div>
+
+  <div id="note-preview" class="hidden">
+    <div class="note-preview-inner">Release to create note</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
